@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    color: white;
+}
+
+.weather-container {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255,255,255,0.10);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #00b4db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0083b0;
+}
+
+#message {
+    margin-top: 15px;
+    color: #ffd166;
+}
+
+.weather-card {
+    margin-top: 25px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 55px;
+    color: #80eaff;
+}
+
+#description {
+    margin: 10px;
+    color: #ddd;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.detail-box {
+    flex: 1;
+    background: rgba(255,255,255,0.12);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.detail-box span {
+    font-size: 25px;
+}
+
+.detail-box p {
+    margin: 8px 0;
+    color: #ccc;
+}
+
+.forecast {
+    margin-top: 30px;
+}
+
+.forecast h3 {
+    margin-bottom: 15px;
+}
+
+.forecast-day {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-top: 8px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #bbb;
+    font-size: 12px;
+}
+
+@media(max-width: 400px) {
+    .weather-container {
+        padding: 20px 15px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .details {
+        gap: 8px;
+    }
+}
+

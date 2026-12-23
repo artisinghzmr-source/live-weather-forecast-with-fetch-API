@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+
+        <h1>🌤 Weather Forecast</h1>
+        <p class="subtitle">Check live weather of any city</p>
+
+        <div class="search-box">
+            <input type="text" id="cityInput"
+                placeholder="Enter city name...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div class="weather-card" id="weatherCard">
+
+            <h2 id="cityName">City Name</h2>
+            <div class="weather-icon" id="weatherIcon">🌤️</div>
+
+            <h1 id="temperature">--°C</h1>
+            <p id="description">Weather condition</p>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+            </div>
+
+            <div class="forecast">
+                <h3>7-Day Forecast</h3>
+                <div id="forecastList"></div>
+            </div>
+
+        </div>
+
+        <footer>
+            Weather data by Open-Meteo
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
